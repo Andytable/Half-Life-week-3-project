@@ -6,3 +6,17 @@ it back to the original octave. It also has a joystick and an OLED screen for im
 currently playing. Finally, an LED is included as a quality-of-life feature to display the current beat and indicate which functions are active. This allows the player to control the octave, background chords, and beat while keeping the keyboard 
 simple and easy to use.
 <img width="1588" height="900" alt="image" src="https://github.com/user-attachments/assets/b52a2a6c-6c35-4039-af91-5d73ca2eb347" />
+
+## Bill of Materials (BOM)
+
+| Item | Qty Needed | Buy Pack | Merchant | Price (USD) | Total (USD) | URL |
+|---|---:|---|---|---:|---:|---|
+| RB-Cyt-268 Joystick Module | 1 | 1 pc | RobotShop | $3.05 | $3.45 | https://ca.robotshop.com/products/robotshop-2-axis-joystick-module-button |
+| Stereo Enclosed Speakers (3W, 4Ω) | 2 | 1 set of 2 | Adafruit | $7.50 | $8.48 | https://www.adafruit.com/product/1669 |
+| EC11 Rotary Encoder Module | 1 | 1 module | RobotShop | $2.91 | $3.29 | https://ca.robotshop.com/products/ec11-rotary-encoder-module |
+| Tactile Push Buttons (6×6mm) | 10 | 2 packs of 10 | Universal-Solder | $1.78 | $2.01 | https://www.universal-solder.ca/product/10-x-tactile-push-button-6x6-mm-short-thd/ |
+| Red LED (5mm) | 3 | 50-pack | AliExpress | $1.20 | $1.36 | https://www.aliexpress.com/item/1005005510109796.html |
+| Resistors (220Ω) | 3 | 100-pack | AliExpress | $1.20 | $1.36 | https://www.aliexpress.com/item/1005002369567811.html |
+| OLED Display (0.96", 128×64, I2C) | 1 | 1 pc | Universal-Solder | $2.98 | $3.37 | https://www.universal-solder.ca/product/oled-i2c-0-96-inch-128x64-pixel-ssd1306-sh1106-3-5v/ |
+| MAX98357 I2S 3W Class-D Amplifier | 2 | 2 modules | Universal-Solder | $5.25 | $5.93 | https://www.universal-solder.ca/product/max98357-class-d-amplifier-3w-i2s-interface/ |
+| **TOTAL** | | | |  | **$29.25** | |
