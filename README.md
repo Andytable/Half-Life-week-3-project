@@ -3,6 +3,7 @@
 <img width="1543" height="922" alt="Circuit Schematic" src="https://github.com/user-attachments/assets/ecd31d3a-9081-48d9-81a1-67aae5c3fe80" />
 
 *Figure 1. Complete circuit schematic of the project.*
+
 This is a simple keyboard based on the ESP32-S3. It has seven keys for playing the notes of the scale and three additional keys for adjusting the octave. The left key lowers the octave, the right key increases the octave, and the middle key resets 
 it back to the original octave. It also has a joystick and an OLED screen for implementing automatic background chords. The joystick allows the player to change the background chord while playing, and the OLED screen displays the chord that is 
 currently playing. Finally, an LED is included as a quality-of-life feature to display the current beat and indicate which functions are active. This allows the player to control the octave, background chords, and beat while keeping the keyboard 
