@@ -18,7 +18,8 @@ For my schematics, I started with a Fritzing project because I felt more comfort
 I wasn’t planning to make a PCB at first, but my friend pointed out that a breadboard build would be easy to take apart and might not get approved as a hardware project. So I decided to make a schematic for the PCB, and to my surprise, it was much easier to work with. Since there were a lot of switches and buttons, I separated them into groups so I wouldn’t mix them up. I grouped seven buttons together for the keys and kept the other three separate because they control the chords and beats.
 The PCB layout changed multiple times. I moved the ESP32 to the top-right corner after getting feedback on my first-week project that nearby electronics could affect its wireless signal. I don’t expect that to be a big issue here because this project doesn’t use Wi-Fi, but I’ll keep it in mind for my next project.
  I decided to make my joystick on the top left because well while my right hand is playing the it will be pretty uncomfortable have the joystick also in the middle on the right in that case sometimes I have to stretch long wires across the board to reach the joystick which does look pretty ugly but I have no other choices. 
-<img width="1588" height="900" alt="image" src="https://github.com/user-attachments/assets/b52a2a6c-6c35-4039-af91-5d73ca2eb347" />
+ <img width="1457" height="910" alt="image" src="https://github.com/user-attachments/assets/5774a7b8-825d-4e9f-931c-1c98137a4586" />
+
 
 ## Bill of Materials (BOM)
 
