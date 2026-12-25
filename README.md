@@ -20,17 +20,29 @@ The PCB layout changed multiple times. I moved the ESP32 to the top-right corner
  I decided to make my joystick on the top left because well while my right hand is playing the it will be pretty uncomfortable have the joystick also in the middle on the right in that case sometimes I have to stretch long wires across the board to reach the joystick which does look pretty ugly but I have no other choices. 
  <img width="1457" height="910" alt="image" src="https://github.com/user-attachments/assets/5774a7b8-825d-4e9f-931c-1c98137a4586" />
 
-
 ## Bill of Materials (BOM)
 
-| Item | Qty Needed | Buy Pack | Merchant | Price (USD) | Total (USD) | URL |
-|---|---:|---|---|---:|---:|---|
-| RB-Cyt-268 Joystick Module | 1 | 1 pc | RobotShop | $3.05 | $3.45 | https://ca.robotshop.com/products/robotshop-2-axis-joystick-module-button |
-| Stereo Enclosed Speakers (3W, 4Ω) | 2 | 1 set of 2 | Adafruit | $7.50 | $8.48 | https://www.adafruit.com/product/1669 |
-| EC11 Rotary Encoder Module | 1 | 1 module | RobotShop | $2.91 | $3.29 | https://ca.robotshop.com/products/ec11-rotary-encoder-module |
-| Tactile Push Buttons (6×6mm) | 10 | 2 packs of 10 | Universal-Solder | $1.78 | $2.01 | https://www.universal-solder.ca/product/10-x-tactile-push-button-6x6-mm-short-thd/ |
-| Red LED (5mm) | 3 | 50-pack | AliExpress | $1.20 | $1.36 | https://www.aliexpress.com/item/1005005510109796.html |
-| Resistors (220Ω) | 3 | 100-pack | AliExpress | $1.20 | $1.36 | https://www.aliexpress.com/item/1005002369567811.html |
-| OLED Display (0.96", 128×64, I2C) | 1 | 1 pc | Universal-Solder | $2.98 | $3.37 | https://www.universal-solder.ca/product/oled-i2c-0-96-inch-128x64-pixel-ssd1306-sh1106-3-5v/ |
-| MAX98357 I2S 3W Class-D Amplifier | 2 | 2 modules | Universal-Solder | $5.25 | $5.93 | https://www.universal-solder.ca/product/max98357-class-d-amplifier-3w-i2s-interface/ |
-| **TOTAL** | | | |  | **$29.25** | |
+| Product | Price (USD) | Vendor |
+| :--- | ---: | :--- |
+| ESP32-S3-DevKitC-1 (44-pin, N8R2) | $6.90 | [AliExpress](https://www.aliexpress.com/item/1005006737960797.html) |
+| MAX98357A I2S 3W Mono Amplifier (×2) | $3.08 | [AliExpress](https://www.aliexpress.com/item/1005007003802663.html) |
+| 4-Ohm 3W Speakers (Pair) | $2.42 | [AliExpress](https://www.aliexpress.com/w/wholesale-3W-4-Ohm-3070-enclosed-speaker-pair.html) |
+| Outemu MX Linear Red Switches (10 pcs) | $3.27 | [AliExpress](https://www.aliexpress.com/w/wholesale-MX-linear-red-switches-10pcs.html) |
+| 1u MX Blank PBT Keycaps (10 pcs) | $3.69 | [AliExpress](https://www.aliexpress.com/w/wholesale-1u-MX-keycaps-10pcs.html) |
+| 0.96" SSD1306 128×64 I2C OLED Display | $2.45 | [AliExpress](https://www.aliexpress.com/w/wholesale-0.96-inch-OLED-SSD1306-I2C-128x64.html) |
+| KY-023 Dual-Axis Joystick Module w/ Switch | $1.39 | [AliExpress](https://www.aliexpress.com/w/wholesale-KY-023-joystick-module.html) |
+| EC11 5-Pin Rotary Encoder w/ Switch | $2.29 | [AliExpress](https://www.aliexpress.com/w/wholesale-EC11-rotary-encoder-20mm-D-shaft.html) |
+| 6×6×7 mm Tactile Push Buttons (50 pcs) | $2.37 | [AliExpress](https://www.aliexpress.com/w/wholesale-6x6x7mm-tactile-push-button-switch.html) |
+| 5 mm Red LEDs (100 pcs) | $2.13 | [AliExpress](https://www.aliexpress.com/w/wholesale-5mm-red-LED-diode-100pcs.html) |
+| 1/4W 1% Resistor Kit (220Ω, 15kΩ, 4.7kΩ) | $2.99 | [AliExpress](https://www.aliexpress.com/w/wholesale-1-4W-metal-film-resistor-kit-300pcs.html) |
+| 2.54 mm 40-Pin Male & Female Header Kit | $2.08 | [AliExpress](https://www.aliexpress.com/w/wholesale-2.54mm-40-pin-female-male-header-kit.html) |
+| 2.54 mm Dupont F-F Jumper Wires (40 pcs) | $1.81 | [AliExpress](https://www.aliexpress.com/w/wholesale-40pcs-female-to-female-dupont-jumper-wire.html) |
+| M3 × 12 mm Socket Head Screws (Allowance) | $1.23 | [AliExpress](https://www.aliexpress.com/w/wholesale-M3x12mm-socket-head-screw-20pcs.html) |
+| JZC-S3 Rev B 2-Layer PCB 174×102 mm (1/5 share, Allowance) | $2.52 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| PLA Filament / 3D-Printed Enclosure (~100 g, Allowance) | $2.00 | Local 3D Print |
+| **Parts Subtotal** | **$42.62** | **AliExpress + JLCPCB + Local** |
+| Shipping Reserve (JLCPCB Global Standard; AliExpress Free) | $10.00 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| Tax Reserve (13% HST on AliExpress items) | $4.95 | Estimated Tax |
+| **Total (Single-Unit Basis)** | **$57.57** | **All Vendors** |
+nit Basis)** | **$57.57** | **All Vendors** |
+
