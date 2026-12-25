@@ -1,4 +1,5 @@
-<img width="2367" height="1310" alt="Screenshot 2026-12-10 195431" src="https://github.com/user-attachments/assets/cce61d4b-6800-4159-bbb4-f5f842d00ee2" />
+<img width="1922" height="1102" alt="image" src="https://github.com/user-attachments/assets/335c3ee1-51a3-4296-a9e1-e4ea5c3e9ff9" />
+
 <img width="1470" height="956" alt="Screenshot 2026-10-21 at 11 24 57 PM" src="https://github.com/user-attachments/assets/40db9339-c648-4d63-8739-6bc9dc7d79d3" />
 <img width="1938" height="1022" alt="image" src="https://github.com/user-attachments/assets/3575ff1c-61b9-4d1b-8a4b-9567902bceaf" />
 <img width="1543" height="922" alt="Circuit Schematic" src="https://github.com/user-attachments/assets/ecd31d3a-9081-48d9-81a1-67aae5c3fe80" />
