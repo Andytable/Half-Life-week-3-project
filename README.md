@@ -6,7 +6,7 @@
 
 *Figure 1. Complete circuit schematic of the project.*
 
-This is a simple keyboard based on the ESP32-S3. It has seven keys for playing the notes of the scale and three additional keys for adjusting the octave. The left key lowers the octave, the right key increases the octave, and the middle key resets 
+This is a simple keyboard based on the ESP32-S3. It is simply a keyboard. And a keyboard is used to play music notes. And this. Is the keyboard that can be used to play music notes. And as in keyboard I meant. The MIDI keyboard. Instead of a grand piano. It has seven keys for playing the notes of the scale and three additional keys for adjusting the octave. The left key lowers the octave, the right key increases the octave, and the middle key resets 
 it back to the original octave. It also has a joystick and an OLED screen for implementing automatic background chords. The joystick allows the player to change the background chord while playing, and the OLED screen displays the chord that is 
 currently playing. Finally, an LED is included as a quality-of-life feature to display the current beat and indicate which functions are active. This allows the player to control the octave, background chords, and beat while keeping the keyboard 
 simple and easy to use.
