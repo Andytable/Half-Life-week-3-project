@@ -38,8 +38,9 @@ The PCB layout changed multiple times. I moved the ESP32 to the top-right corner
 | 2.54 mm 40-Pin Male & Female Header Kit | 1 kit | $2.08 | [AliExpress](https://www.aliexpress.com/w/wholesale-2.54mm-40-pin-female-male-header-kit.html) |
 | 2.54 mm Dupont F-F Jumper Wires (40-pack) | 1 set | $1.81 | [AliExpress](https://www.aliexpress.com/w/wholesale-40pcs-female-to-female-dupont-jumper-wire.html) |
 | M3 × 12 mm Socket Head Screws (Allowance) | 6 | $1.23 | [AliExpress](https://www.aliexpress.com/w/wholesale-M3x12mm-socket-head-screw-20pcs.html) |
-| JZC-S3 Rev B 2-Layer PCB 174×102 mm (1/5 of $8.70 for 5) | 1 | $1.74 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| **Parts Subtotal** | | **$39.84** | **AliExpress + JLCPCB** |
-| Shipping Estimate (JLCPCB; AliExpress Free) | | $1.50 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| JZC-S3 Rev B 2-Layer PCB 174x102 mm (1/5 of $12.60 for 5) | 1 | $2.52 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| **Parts Subtotal** | | **$40.62** | **AliExpress + JLCPCB** |
+| Shipping Estimate (JLCPCB Global Standard Direct Line to Canada; AliExpress Free) | | $10.63 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | Tax Reserve (13% HST on AliExpress items) | | $4.95 | Estimated Tax |
-| **Total (Single-Unit Basis)** | | **$46.29** | **All Vendors** |
+| **Total (Single-Unit Basis)** | | **$56.20** | **All Vendors** |
+
